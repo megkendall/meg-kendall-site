@@ -1,7 +1,7 @@
 # Meg Kendall — Personal Site
 
-Personal portfolio site for [Meg Kendall](https://github.com/megkendall) — writer and analyst working at
-the intersection of climate communications, public administration, and data. The site covers her
+Personal portfolio site for [Meg Kendall](https://github.com/megkendall) — writer and strategist working at
+the intersection of climate communications, environmental sustainability, and public administration. The site covers her
 background (botany, orientation & mobility, public administration), her work at The Climate Hub,
 selected clients, portfolio pieces, and ongoing coursework in data analysis and GIS.
 
